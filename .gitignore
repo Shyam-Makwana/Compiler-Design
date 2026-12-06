@@ -1,0 +1,4 @@
+lex.yy.c
+lexical
+lexer
+*.out
