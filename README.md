@@ -2,6 +2,8 @@
 
 Programs for the main ideas in the front end of a compiler: breaking code into tokens and parsing grammars. Each folder has the code, sample output screenshots and a short PDF write up.
 
+Want to try these ideas without installing anything? The [All In One Compiler](https://compiler.shyammakwana.com) site runs FIRST and FOLLOW, LL(1) parsing, a tokenizer and more in your browser.
+
 ## What is inside
 
 | Folder | What it does | Language |
